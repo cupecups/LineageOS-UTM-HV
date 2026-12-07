@@ -1,6 +1,9 @@
 you can run android on your iphone or ipad with another way
 1. [husk](https://github.com/Leviidev/Husk)<br>
 2. [andrium](https://github.com/imxieyi/Kernarium)<br>
+3. [twoyi](https://twoyi.app/)<br>
+4. [Alink+](https://alinkgram.com/apps/plus/)<br>
+
 
 # LINEAGEOS or GSI ANDROID WITH UTM HV
 ## this project start from great work 0xCAFEBABE and jqssun to make android or any GSI android rom work with UTM
